@@ -4,7 +4,7 @@ This wiki is a simple guide for the beginner bioinformatician or the computer sc
 
 ## **Contents**
 
-1. Software to download
+1. Software setup
 2. Downloading data from NCBI
 3. Quality control of raw data
 4. Ribosomal RNA removal
